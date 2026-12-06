@@ -11,12 +11,9 @@ from apis.notion.notional.blocks import (
     Paragraph,
     Quote,
 )
-from apis.notion.notional.text import TextObject
-from apis.notion.notional.types import (
-    MentionObject,
-    Title,
-    UploadFile,
-)
+from apis.notion.notional.files import UploadFile
+from apis.notion.notional.property_value import Title
+from apis.notion.notional.text import MentionObject, TextObject
 from apis.notion.page import Page
 from apis.notion.session import get_session
 

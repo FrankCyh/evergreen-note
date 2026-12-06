@@ -24,20 +24,16 @@ from apis.notion.notional.blocks import (
     TextBlock,
     WithChildrenMixin,
 )
-from apis.notion.notional.text import TextObject
-from apis.notion.notional.types import (
-    MentionPage,
-    Relation,
-    UploadFile,
-    URL,
-)
+from apis.notion.notional.files import UploadFile
+from apis.notion.notional.property_value import URL, Relation
+from apis.notion.notional.text import MentionPage, TextObject
+from apis.notion.markdown_import import HtmlParser
 from apis.notion.page import Page
-from apis.notion.page_import import (
+from apis.notion.session import get_session
+from apis.notion.sync.page_import import (
     append_and_check_block_l,
     upload_local_file_d,
 )
-from apis.notion.parser import HtmlParser
-from apis.notion.session import get_session
 from apis.notion.util import open_page_in_chrome
 from apis.postgres.file_utils import get_absolute_path_from_local_path
 from apis.postgres.query_executor import fetch_all
